@@ -1,0 +1,32 @@
+[project]
+name = "laiaric-mcp"
+version = "0.1.0"
+description = "MCP server for xeditai/laiaric-open: local text-to-JSON extraction for agents, through Ollama"
+readme = "README.md"
+authors = [
+    { name = "xeditai" }
+]
+license = "Apache-2.0"
+keywords = ["mcp", "ollama", "json", "extraction", "agents", "llm"]
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.29.0",
+    "mcp>=1.10",
+]
+
+[project.urls]
+Repository = "https://github.com/raycollabs/laiamcp"
+Model = "https://huggingface.co/xeditai/laiaric-open"
+Ollama = "https://ollama.com/xeditai/laiaric-open"
+
+[project.scripts]
+laiaric-mcp = "laiaric_mcp:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
