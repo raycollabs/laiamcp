@@ -1,5 +1,11 @@
 # laiaric-mcp
 
+[![PyPI](https://img.shields.io/pypi/v/laiaric-mcp)](https://pypi.org/project/laiaric-mcp/)
+[![CI](https://github.com/raycollabs/laiamcp/actions/workflows/ci.yml/badge.svg)](https://github.com/raycollabs/laiamcp/actions/workflows/ci.yml)
+[![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.raycollabs%2Flaiaric--mcp-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.raycollabs/laiaric-mcp)
+[![Ollama](https://img.shields.io/badge/Ollama-xeditai%2Flaiaric--open-black)](https://ollama.com/xeditai/laiaric-open)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 An MCP server for [xeditai/laiaric-open](https://huggingface.co/xeditai/laiaric-open). Laiaric-open is a small open-weight model that turns unstructured text into JSON.
 
 Agents make many small extraction steps: read a ticket, a log line, or a spec, and fill typed fields. A large LLM for each step costs time and tokens. This server does the step locally in [Ollama](https://ollama.com/xeditai/laiaric-open).
@@ -112,6 +118,12 @@ uv run pytest
 ```
 
 The live test runs only if Ollama has the model installed.
+
+### Release
+
+1. Set the same version in `pyproject.toml` and in both `version` fields of `server.json`.
+2. Push a tag: `git tag v0.1.1 && git push origin v0.1.1`.
+3. The `Release` workflow publishes to PyPI (trusted publishing) and to the MCP Registry (GitHub OIDC).
 
 ## License
 
