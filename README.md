@@ -91,6 +91,15 @@ Result:
 
 This tool checks that Ollama runs and that the model is installed. If the model is not installed, it tells you the `ollama pull` command.
 
+## Glama listing
+
+[![raycollabs/laiamcp MCP server](https://glama.ai/mcp/servers/raycollabs/laiamcp/badges/score.svg)](https://glama.ai/mcp/servers/raycollabs/laiamcp)
+
+On the [Glama listing](https://glama.ai/mcp/servers/raycollabs/laiamcp) you can:
+
+- see the server's tools and its quality score
+- test the server online with the [MCP Inspector](https://glama.ai/mcp/inspector)
+
 ## Configuration
 
 | Variable | Default | Description |
